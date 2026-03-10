@@ -1,0 +1,1 @@
+{"statusCode": 200, "body": "{\"message\": \"Successfully processed S3 events\", \"recordsProcessed\": 1}"}

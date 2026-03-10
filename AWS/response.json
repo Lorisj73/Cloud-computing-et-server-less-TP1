@@ -1,0 +1,1 @@
+{"statusCode": 200, "body": "{\"message\": \"File validation-test.txt uploaded successfully to mon-bucket-tp\", \"bucket\": \"mon-bucket-tp\", \"key\": \"validation-test.txt\"}"}

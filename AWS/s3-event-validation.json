@@ -1,0 +1,19 @@
+{
+  "Records": [
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "eventTime": "2026-03-10T10:18:23.000Z",
+      "eventName": "ObjectCreated:Put",
+      "s3": {
+        "bucket": {
+          "name": "mon-bucket-tp"
+        },
+        "object": {
+          "key": "validation-test.txt",
+          "size": 47
+        }
+      }
+    }
+  ]
+}
